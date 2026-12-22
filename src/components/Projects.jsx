@@ -123,7 +123,7 @@ const Projects = () => {
         More Projects
       </motion.h2>
       <div>
-        {PROJECTS.map((project, index) => (
+        {PROJECTS.filter((project) => !project.hidden).map((project, index) => (
           <ProjectCard key={index} project={project} index={index} />
         ))}
       </div>
