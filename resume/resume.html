@@ -34,7 +34,7 @@
 
   table.skills { width: 100%; border-collapse: collapse; }
   table.skills td { padding: 1.2px 0; vertical-align: top; }
-  table.skills td.k { width: 30%; font-weight: 700; }
+  table.skills td.k { width: 18%; font-weight: 700; }
 
   .item { margin-bottom: 6px; break-inside: avoid; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
@@ -74,7 +74,7 @@
   <h2>Professional Summary</h2>
   <p class="summary">
     M.Tech (CSE) student who builds full-stack and AI-powered applications end to end with Java, Spring Boot, React and
-    Python. Built a Retrieval-Augmented Generation (RAG) tutor on PostgreSQL + pgvector, a deep-reinforcement-learning
+    Python. Built and runs LearnMate, a Retrieval-Augmented Generation (RAG) tutor used by 150 students, plus a deep-reinforcement-learning
     cyber defense platform with explainable AI, and a deep-learning medical imaging app. Seeking a software engineering
     role to ship reliable products and grow in applied AI and backend engineering.
   </p>
@@ -95,9 +95,9 @@
     <tr><td class="k">Languages</td><td>Java, Python, JavaScript (ES6+), SQL, Dart</td></tr>
     <tr><td class="k">Backend</td><td>Spring Boot, FastAPI, Express.js, REST APIs, JWT Authentication</td></tr>
     <tr><td class="k">Frontend &amp; Mobile</td><td>React.js, Redux, Tailwind CSS, HTML5, CSS3, Flutter</td></tr>
-    <tr><td class="k">AI / ML</td><td>RAG, LLMs, Vector Embeddings, Deep Reinforcement Learning, TensorFlow, PyTorch, Vision Transformers, SHAP / Explainable AI</td></tr>
+    <tr><td class="k">AI / ML</td><td>RAG, LLMs, Claude API, Vector Embeddings, Deep Reinforcement Learning, TensorFlow, PyTorch, Vision Transformers, SHAP / Explainable AI</td></tr>
     <tr><td class="k">Databases</td><td>PostgreSQL (pgvector), MySQL, MongoDB, Firebase</td></tr>
-    <tr><td class="k">Tools</td><td>Git, GitHub, Docker</td></tr>
+    <tr><td class="k">Cloud &amp; DevOps</td><td>AWS EC2, Cloudflare Workers, GitHub Actions, Docker, Git, GitHub</td></tr>
   </table>
 </section>
 
@@ -110,12 +110,13 @@
       <div class="meta"><a href="https://srvlearnmate.in">Live: srvlearnmate.in</a></div>
     </div>
     <ul>
+      <li><b>Used by 150 students at one school.</b> Runs on AWS EC2, with encrypted database backups.</li>
       <li>Built a full-stack AI learning assistant where users upload documents and ask context-aware questions answered through <b>Retrieval-Augmented Generation (RAG)</b>.</li>
       <li>Implemented the ingestion pipeline – document parsing, automatic text chunking, embedding generation and semantic retrieval with <b>pgvector on PostgreSQL</b> – so answers stay grounded in the uploaded content.</li>
       <li>Integrated LLM response generation with the retrieval pipeline, supporting subject-aware learning, multiple difficulty levels and conversational memory.</li>
       <li>Secured the platform with <b>JWT role-based authentication</b>: administrators manage document uploads while learners use a conversational chat interface.</li>
     </ul>
-    <div class="tech"><b>Tech:</b> Java, Spring Boot, ReactJS, PostgreSQL, pgvector, REST APIs, JWT, LLMs, Vector Embeddings</div>
+    <div class="tech"><b>Tech:</b> Java, Spring Boot, ReactJS, PostgreSQL, pgvector, REST APIs, JWT, Claude API, Vector Embeddings, AWS EC2</div>
   </div>
 
   <div class="item">

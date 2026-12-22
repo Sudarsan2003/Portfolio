@@ -1,6 +1,6 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { motion, useScroll, useTransform, useSpring } from "motion/react";
-import { FaExternalLinkAlt, FaGithub, FaArrowRight, FaCheck } from "react-icons/fa";
+import { FaExternalLinkAlt, FaGithub, FaArrowRight, FaCheck, FaUsers } from "react-icons/fa";
 import { FEATURED_PROJECT as P } from "../constants";
 
 const RagScene = lazy(() => import("./three/RagScene.jsx"));
@@ -82,6 +82,11 @@ const FeaturedProject = () => {
               Retrieval-Augmented Generation
             </span>
             <h3 className="font-display text-3xl leading-tight sm:text-4xl">{P.title}</h3>
+            {P.usage && (
+              <p className="font-ui mt-4 inline-flex w-fit items-center gap-2.5 rounded-xl bg-amber-300 px-4 py-2 text-base font-semibold text-[#1a1406]">
+                <FaUsers aria-hidden /> {P.usage}
+              </p>
+            )}
             <p className="mt-3 text-lg italic text-amber-100/80">{P.tagline}</p>
             <p className="mt-5 leading-relaxed text-white/70">{P.description}</p>
 

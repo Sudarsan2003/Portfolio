@@ -6,44 +6,13 @@ import project5 from "../assets/projects/project-5.png";
 import project6 from "../assets/projects/project-6.png";
 import project7 from "../assets/projects/project-7.jpg";
 
-export const HERO_CONTENT = `I build modern, scalable, and intelligent web applications by combining clean UI design with robust backend development and AI-powered solutions. Passionate about creating responsive, user-centric experiences, I enjoy transforming complex business requirements into elegant, high-performance applications. I continuously explore emerging technologies including Artificial Intelligence, Retrieval-Augmented Generation (RAG), Cybersecurity, and Cloud Computing while contributing to innovative, technology-driven products. `;
+export const HERO_CONTENT = `I build and run AI web apps. My tutor, LearnMate, is used by 150 students.`;
 
 export const ABOUT_TEXT = `I am a Computer Science graduate currently pursuing my M.Tech in Computer Science and Engineering at Amrita Vishwa Vidyapeetham, Bengaluru. I specialize in developing responsive web applications using React, Spring Boot, Java, and Python, while expanding my expertise in Artificial Intelligence and Machine Learning.
 
 My interests extend beyond front-end development into building complete full-stack applications, AI-powered systems, Retrieval-Augmented Generation (RAG), cybersecurity dashboards, and intelligent healthcare solutions.
 
 I enjoy solving real-world problems through software engineering and continuously strive to learn new technologies, write clean code, and build scalable applications that deliver exceptional user experiences.`;
-
-export const EXPERIENCES = [
-  {
-    year: "2023 - Present",
-    role: "Senior Full Stack Developer",
-    company: "Google Inc.",
-    description: `Led a team in developing and maintaining web applications using JavaScript, React.js, and Node.js. Implemented RESTful APIs and integrated with MongoDB databases. Collaborated with stakeholders to define project requirements and timelines.`,
-    technologies: ["Javascript", "React.js", "Next.js", "mongoDB"],
-  },
-  {
-    year: "2022 - 2023",
-    role: "Frontend Developer",
-    company: "Adobe",
-    description: `Designed and developed user interfaces for web applications using Next.js and React. Worked closely with backend developers to integrate frontend components with Node.js APIs. Implemented responsive designs and optimized frontend performance.`,
-    technologies: ["HTML", "CSS", "Vue.js", "mySQL"],
-  },
-  {
-    year: "2021 - 2022",
-    role: "Full Stack Developer",
-    company: "Facebook",
-    description: `Developed and maintained web applications using JavaScript, React.js, and Node.js. Designed and implemented RESTful APIs for data communication. Collaborated with cross-functional teams to deliver high-quality software products on schedule.`,
-    technologies: ["Python", "Svelte", "Three.js", "Postgres"],
-  },
-  {
-    year: "2020 - 2021",
-    role: "Software Engineer",
-    company: "Paypal",
-    description: `Contributed to the development of web applications using JavaScript, React.js, and Node.js. Managed databases and implemented data storage solutions using MongoDB. Worked closely with product managers to prioritize features and enhancements.`,
-    technologies: ["Ruby", "Rails", "PHP", "Sqlite"],
-  },
-];
 
 export const EDUCATION = [
   {
@@ -79,6 +48,7 @@ export const RESUME_FILENAME = "Manikantha_Sudarshan_Resume.pdf";
 export const FEATURED_PROJECT = {
   name: "LearnMate",
   title: "LearnMate – AI-Powered RAG Tutor",
+  usage: "Used by 150 students at one school",
   tagline: "Ask anything — every answer traces back to your own study material.",
   image: project5,
   description:
@@ -90,11 +60,12 @@ export const FEATURED_PROJECT = {
     "Spring Boot REST API with a React client for chat history, uploads and suggested study prompts.",
   ],
   pipeline: ["Upload", "Chunk", "Embed", "Retrieve", "Generate"],
-  technologies: ["Java", "Spring Boot", "React", "PostgreSQL", "pgvector", "LLMs", "RAG", "JWT", "REST APIs"],
+  technologies: ["Java", "Spring Boot", "React", "PostgreSQL", "pgvector", "Claude API", "RAG", "JWT", "REST APIs", "AWS EC2"],
   demo: "https://srvlearnmate.in",
-  github: "",
+  github: "https://github.com/Sudarsan2003/Learnmate",
 };
 
+// Set hidden: true to keep a project here without showing it on the site.
 export const PROJECTS = [
   {
     title: "CyberDefense – Adaptive Cyber Defense Platform using Deep RL",
@@ -106,6 +77,7 @@ export const PROJECTS = [
   },
   {
     title: "AI-Powered Cardiomegaly Detection App",
+    hidden: true, // until it has a demo
     image: project7,
     description:
       "A cross-platform Flutter app that detects cardiomegaly from chest X-rays using deep learning, served by a FastAPI inference server with Firebase authentication and storage. A locally hosted LLM writes clinician-friendly summaries while keeping patient data private.",
@@ -130,6 +102,7 @@ export const PROJECTS = [
   },
   {
     title: "Food Delivery App",
+    hidden: true, // until it has a demo
     image: project2,
     description:
       "An application for ordering food online and getting it delivered from nearby restaurants.",
@@ -175,6 +148,7 @@ export const TECHNOLOGIES = [
     category: "AI & Machine Learning",
     accent: "#fb7185", // rose-400
     items: [
+      "Claude API",
       "TensorFlow",
       "Keras",
       "Scikit-Learn",
@@ -187,7 +161,16 @@ export const TECHNOLOGIES = [
   {
     category: "Cloud & DevOps",
     accent: "#34d399", // emerald-400
-    items: ["Docker", "Git", "GitHub", "JWT Authentication", "Firebase"],
+    items: [
+      "AWS EC2",
+      "Cloudflare Workers",
+      "GitHub Actions",
+      "Docker",
+      "Git",
+      "GitHub",
+      "JWT Authentication",
+      "Firebase",
+    ],
   },
 ];
 

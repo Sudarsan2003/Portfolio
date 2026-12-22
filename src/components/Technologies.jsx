@@ -28,6 +28,10 @@ import {
   SiGithub,
   SiJsonwebtokens,
   SiFirebase,
+  SiClaude,
+  SiAmazonec2,
+  SiCloudflareworkers,
+  SiGithubactions,
 } from "react-icons/si";
 import { FaJava, FaCss3Alt, FaCode, FaEye, FaLanguage, FaCube } from "react-icons/fa";
 import { TbApi } from "react-icons/tb";
@@ -67,6 +71,10 @@ const ICONS = {
   GitHub: SiGithub,
   "JWT Authentication": SiJsonwebtokens,
   Firebase: SiFirebase,
+  "Claude API": SiClaude,
+  "AWS EC2": SiAmazonec2,
+  "Cloudflare Workers": SiCloudflareworkers,
+  "GitHub Actions": SiGithubactions,
 };
 
 // App-icon style badge: icon in a rounded square tile, label underneath.
